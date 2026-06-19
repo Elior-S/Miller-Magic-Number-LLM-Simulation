@@ -1,0 +1,837 @@
+C:\Users\matan\AppData\Local\Programs\Python\Python313\python.exe "C:\Users\matan\OneDrive\Desktop\לימודים\שנה ה\סמינר\project\miler_test.py"
+2026-05-14 00:15:47,135 - INFO - Loading personas...
+2026-05-14 00:15:47,138 - INFO -
+==================================================
+2026-05-14 00:15:47,138 - INFO - Running P01
+2026-05-14 00:15:47,138 - INFO - ==================================================
+2026-05-14 00:15:47,138 - INFO -   N=3, run 1/3
+2026-05-14 00:15:47,138 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:16:09,850 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:16:09,857 - INFO -     ✓ Accuracy: 62.0%
+2026-05-14 00:16:09,857 - INFO -   N=3, run 2/3
+2026-05-14 00:16:09,857 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:16:38,729 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:16:38,732 - INFO -     ✓ Accuracy: 90.0%
+2026-05-14 00:16:38,732 - INFO -   N=3, run 3/3
+2026-05-14 00:16:38,732 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:17:03,797 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:17:03,798 - INFO -     ✓ Accuracy: 76.0%
+2026-05-14 00:17:03,798 - INFO -   Average accuracy for N=3: 76.0%
+2026-05-14 00:17:03,799 - INFO -   N=4, run 1/3
+2026-05-14 00:17:03,799 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:17:45,551 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:17:45,553 - INFO -     ✓ Accuracy: 84.0%
+2026-05-14 00:17:45,554 - INFO -   N=4, run 2/3
+2026-05-14 00:17:45,554 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:18:19,351 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:18:19,353 - INFO -     ✓ Accuracy: 84.0%
+2026-05-14 00:18:19,353 - INFO -   N=4, run 3/3
+2026-05-14 00:18:19,353 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:18:40,921 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:18:40,923 - INFO -     ✓ Accuracy: 84.0%
+2026-05-14 00:18:40,923 - INFO -   Average accuracy for N=4: 84.0%
+2026-05-14 00:18:40,923 - INFO -   N=5, run 1/3
+2026-05-14 00:18:40,924 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:19:23,499 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:19:23,500 - INFO -     ✓ Accuracy: 66.0%
+2026-05-14 00:19:23,500 - INFO -   N=5, run 2/3
+2026-05-14 00:19:23,501 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:19:53,693 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:19:53,694 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 00:19:53,694 - INFO -   N=5, run 3/3
+2026-05-14 00:19:53,694 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:20:20,734 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:20:20,735 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:20:20,736 - INFO -   Average accuracy for N=5: 64.0%
+2026-05-14 00:20:20,736 - INFO -   N=6, run 1/3
+2026-05-14 00:20:20,736 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:20:58,379 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:20:58,382 - INFO -     ✓ Accuracy: 44.0%
+2026-05-14 00:20:58,382 - INFO -   N=6, run 2/3
+2026-05-14 00:20:58,382 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:21:37,073 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:21:37,075 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 00:21:37,075 - INFO -   N=6, run 3/3
+2026-05-14 00:21:37,075 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:22:35,992 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:22:35,994 - WARNING - Could not extract valid accuracy from response
+2026-05-14 00:22:35,995 - WARNING -     ⚠️ Could not parse accuracy
+2026-05-14 00:22:35,995 - INFO -   Average accuracy for N=6: 51.0%
+2026-05-14 00:22:35,995 - INFO -   N=7, run 1/3
+2026-05-14 00:22:35,995 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:23:15,564 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:23:15,566 - INFO -     ✓ Accuracy: 52.0%
+2026-05-14 00:23:15,566 - INFO -   N=7, run 2/3
+2026-05-14 00:23:15,566 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:23:51,538 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:23:51,539 - INFO -     ✓ Accuracy: 40.0%
+2026-05-14 00:23:51,539 - INFO -   N=7, run 3/3
+2026-05-14 00:23:51,539 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:24:34,958 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:24:34,960 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 00:24:34,960 - INFO -   Average accuracy for N=7: 43.3%
+2026-05-14 00:24:34,960 - INFO -   N=8, run 1/3
+2026-05-14 00:24:34,960 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:25:06,519 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:25:06,521 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 00:25:06,521 - INFO -   N=8, run 2/3
+2026-05-14 00:25:06,521 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:25:53,347 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:25:53,349 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 00:25:53,349 - INFO -   N=8, run 3/3
+2026-05-14 00:25:53,349 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:26:36,648 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:26:36,650 - INFO -     ✓ Accuracy: 60.0%
+2026-05-14 00:26:36,650 - INFO -   Average accuracy for N=8: 43.3%
+2026-05-14 00:26:36,651 - INFO -
+==================================================
+2026-05-14 00:26:36,651 - INFO - Running P02
+2026-05-14 00:26:36,651 - INFO - ==================================================
+2026-05-14 00:26:36,651 - INFO -   N=3, run 1/3
+2026-05-14 00:26:36,651 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:26:57,550 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:26:57,552 - INFO -     ✓ Accuracy: 60.0%
+2026-05-14 00:26:57,552 - INFO -   N=3, run 2/3
+2026-05-14 00:26:57,552 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:27:11,131 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:27:11,134 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:27:11,134 - INFO -   N=3, run 3/3
+2026-05-14 00:27:11,134 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:27:29,475 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:27:29,476 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 00:27:29,476 - INFO -   Average accuracy for N=3: 53.3%
+2026-05-14 00:27:29,476 - INFO -   N=4, run 1/3
+2026-05-14 00:27:29,476 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:28:02,254 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:28:02,256 - INFO -     ✓ Accuracy: 64.0%
+2026-05-14 00:28:02,256 - INFO -   N=4, run 2/3
+2026-05-14 00:28:02,256 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:28:34,701 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:28:34,703 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:28:34,704 - INFO -   N=4, run 3/3
+2026-05-14 00:28:34,704 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:28:59,206 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:28:59,207 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 00:28:59,207 - INFO -   Average accuracy for N=4: 53.3%
+2026-05-14 00:28:59,207 - INFO -   N=5, run 1/3
+2026-05-14 00:28:59,208 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:29:34,957 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:29:34,967 - INFO -     ✓ Accuracy: 40.0%
+2026-05-14 00:29:34,967 - INFO -   N=5, run 2/3
+2026-05-14 00:29:34,967 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:30:09,369 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:30:09,372 - INFO -     ✓ Accuracy: 44.0%
+2026-05-14 00:30:09,372 - INFO -   N=5, run 3/3
+2026-05-14 00:30:09,372 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:30:33,622 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:30:33,624 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 00:30:33,624 - INFO -   Average accuracy for N=5: 38.7%
+2026-05-14 00:30:33,624 - INFO -   N=6, run 1/3
+2026-05-14 00:30:33,624 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:30:57,198 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:30:57,200 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 00:30:57,201 - INFO -   N=6, run 2/3
+2026-05-14 00:30:57,201 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:31:36,277 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:31:36,279 - INFO -     ✓ Accuracy: 10.0%
+2026-05-14 00:31:36,279 - INFO -   N=6, run 3/3
+2026-05-14 00:31:36,279 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:32:06,835 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:32:06,837 - INFO -     ✓ Accuracy: 22.0%
+2026-05-14 00:32:06,837 - INFO -   Average accuracy for N=6: 20.0%
+2026-05-14 00:32:06,837 - INFO -   N=7, run 1/3
+2026-05-14 00:32:06,837 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:32:43,636 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:32:43,637 - INFO -     ✓ Accuracy: 46.0%
+2026-05-14 00:32:43,638 - INFO -   N=7, run 2/3
+2026-05-14 00:32:43,638 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:33:05,946 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:33:05,948 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 00:33:05,948 - INFO -   N=7, run 3/3
+2026-05-14 00:33:05,948 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:33:28,639 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:33:28,641 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 00:33:28,642 - INFO -   Average accuracy for N=7: 36.0%
+2026-05-14 00:33:28,642 - INFO -   N=8, run 1/3
+2026-05-14 00:33:28,642 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:34:05,990 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:34:05,993 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 00:34:05,993 - INFO -   N=8, run 2/3
+2026-05-14 00:34:05,993 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:34:35,139 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:34:35,141 - INFO -     ✓ Accuracy: 12.0%
+2026-05-14 00:34:35,141 - INFO -   N=8, run 3/3
+2026-05-14 00:34:35,141 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:35:31,259 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:35:31,260 - INFO -     ✓ Accuracy: 8.0%
+2026-05-14 00:35:31,261 - INFO -   Average accuracy for N=8: 17.3%
+2026-05-14 00:35:31,261 - INFO -
+==================================================
+2026-05-14 00:35:31,261 - INFO - Running P03
+2026-05-14 00:35:31,261 - INFO - ==================================================
+2026-05-14 00:35:31,261 - INFO -   N=3, run 1/3
+2026-05-14 00:35:31,261 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:35:55,536 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:35:55,538 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 00:35:55,538 - INFO -   N=3, run 2/3
+2026-05-14 00:35:55,539 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:36:17,387 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:36:17,389 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:36:17,389 - INFO -   N=3, run 3/3
+2026-05-14 00:36:17,389 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:36:47,319 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:36:47,321 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:36:47,321 - INFO -   Average accuracy for N=3: 64.7%
+2026-05-14 00:36:47,321 - INFO -   N=4, run 1/3
+2026-05-14 00:36:47,321 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:37:22,521 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:37:22,523 - INFO -     ✓ Accuracy: 62.0%
+2026-05-14 00:37:22,524 - INFO -   N=4, run 2/3
+2026-05-14 00:37:22,524 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:38:07,174 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:38:07,177 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 00:38:07,177 - INFO -   N=4, run 3/3
+2026-05-14 00:38:07,177 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:38:30,008 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:38:30,010 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 00:38:30,011 - INFO -   Average accuracy for N=4: 57.3%
+2026-05-14 00:38:30,011 - INFO -   N=5, run 1/3
+2026-05-14 00:38:30,011 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:39:04,141 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:39:04,143 - INFO -     ✓ Accuracy: 36.0%
+2026-05-14 00:39:04,143 - INFO -   N=5, run 2/3
+2026-05-14 00:39:04,143 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:39:47,110 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:39:47,112 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 00:39:47,112 - INFO -   N=5, run 3/3
+2026-05-14 00:39:47,112 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:40:24,632 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:40:24,634 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 00:40:24,634 - INFO -   Average accuracy for N=5: 44.0%
+2026-05-14 00:40:24,634 - INFO -   N=6, run 1/3
+2026-05-14 00:40:24,634 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:41:03,470 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:41:03,472 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 00:41:03,472 - INFO -   N=6, run 2/3
+2026-05-14 00:41:03,472 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:41:43,919 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:41:43,921 - INFO -     ✓ Accuracy: 56.0%
+2026-05-14 00:41:43,921 - INFO -   N=6, run 3/3
+2026-05-14 00:41:43,921 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:42:13,413 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:42:13,415 - INFO -     ✓ Accuracy: 40.0%
+2026-05-14 00:42:13,415 - INFO -   Average accuracy for N=6: 41.3%
+2026-05-14 00:42:13,415 - INFO -   N=7, run 1/3
+2026-05-14 00:42:13,416 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:42:58,812 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:42:58,812 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 00:42:58,813 - INFO -   N=7, run 2/3
+2026-05-14 00:42:58,813 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:43:27,713 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:43:27,714 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 00:43:27,714 - INFO -   N=7, run 3/3
+2026-05-14 00:43:27,715 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:44:09,359 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:44:09,361 - INFO -     ✓ Accuracy: 12.0%
+2026-05-14 00:44:09,361 - INFO -   Average accuracy for N=7: 20.0%
+2026-05-14 00:44:09,361 - INFO -   N=8, run 1/3
+2026-05-14 00:44:09,361 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:44:12,651 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 503 Service Unavailable"
+2026-05-14 00:44:12,654 - WARNING - API error (attempt 1/3): 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+2026-05-14 00:44:12,655 - INFO - Waiting 5 seconds before retry...
+2026-05-14 00:44:17,655 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:44:48,721 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:44:48,723 - INFO -     ✓ Accuracy: 22.0%
+2026-05-14 00:44:48,723 - INFO -   N=8, run 2/3
+2026-05-14 00:44:48,723 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:45:19,423 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:45:19,426 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 00:45:19,426 - INFO -   N=8, run 3/3
+2026-05-14 00:45:19,426 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:46:09,455 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:46:09,458 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 00:46:09,458 - INFO -   Average accuracy for N=8: 30.7%
+2026-05-14 00:46:09,458 - INFO -
+==================================================
+2026-05-14 00:46:09,458 - INFO - Running P04
+2026-05-14 00:46:09,458 - INFO - ==================================================
+2026-05-14 00:46:09,458 - INFO -   N=3, run 1/3
+2026-05-14 00:46:09,458 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:46:42,741 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:46:42,742 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 00:46:42,742 - INFO -   N=3, run 2/3
+2026-05-14 00:46:42,743 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:47:05,399 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:47:05,402 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 00:47:05,402 - INFO -   N=3, run 3/3
+2026-05-14 00:47:05,402 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:47:36,206 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:47:36,208 - INFO -     ✓ Accuracy: 92.0%
+2026-05-14 00:47:36,208 - INFO -   Average accuracy for N=3: 94.7%
+2026-05-14 00:47:36,208 - INFO -   N=4, run 1/3
+2026-05-14 00:47:36,208 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:48:03,986 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:48:03,986 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 00:48:03,986 - INFO -   N=4, run 2/3
+2026-05-14 00:48:03,986 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:48:42,504 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:48:42,506 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 00:48:42,506 - INFO -   N=4, run 3/3
+2026-05-14 00:48:42,506 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:49:15,127 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:49:15,129 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 00:49:15,129 - INFO -   Average accuracy for N=4: 96.7%
+2026-05-14 00:49:15,129 - INFO -   N=5, run 1/3
+2026-05-14 00:49:15,130 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:49:37,756 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:49:37,758 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 00:49:37,759 - INFO -   N=5, run 2/3
+2026-05-14 00:49:37,759 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:50:00,712 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:50:00,714 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 00:50:00,714 - INFO -   N=5, run 3/3
+2026-05-14 00:50:00,714 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:50:32,328 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:50:32,330 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 00:50:32,330 - INFO -   Average accuracy for N=5: 94.0%
+2026-05-14 00:50:32,330 - INFO -   N=6, run 1/3
+2026-05-14 00:50:32,330 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:51:12,089 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:51:12,091 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 00:51:12,091 - INFO -   N=6, run 2/3
+2026-05-14 00:51:12,091 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:51:37,567 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:51:37,569 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 00:51:37,569 - INFO -   N=6, run 3/3
+2026-05-14 00:51:37,570 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:51:58,470 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:51:58,472 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 00:51:58,473 - INFO -   Average accuracy for N=6: 90.0%
+2026-05-14 00:51:58,473 - INFO -   N=7, run 1/3
+2026-05-14 00:51:58,473 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:52:31,588 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:52:31,589 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 00:52:31,590 - INFO -   N=7, run 2/3
+2026-05-14 00:52:31,590 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:53:09,258 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:53:09,259 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 00:53:09,259 - INFO -   N=7, run 3/3
+2026-05-14 00:53:09,259 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:53:37,093 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:53:37,095 - INFO -     ✓ Accuracy: 92.0%
+2026-05-14 00:53:37,095 - INFO -   Average accuracy for N=7: 92.0%
+2026-05-14 00:53:37,095 - INFO -   N=8, run 1/3
+2026-05-14 00:53:37,095 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:54:14,671 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:54:14,671 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 00:54:14,671 - INFO -   N=8, run 2/3
+2026-05-14 00:54:14,671 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:54:44,523 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:54:44,525 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 00:54:44,525 - INFO -   N=8, run 3/3
+2026-05-14 00:54:44,525 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:55:15,267 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:55:15,270 - INFO -     ✓ Accuracy: 90.0%
+2026-05-14 00:55:15,270 - INFO -   Average accuracy for N=8: 85.3%
+2026-05-14 00:55:15,270 - INFO -
+==================================================
+2026-05-14 00:55:15,270 - INFO - Running P05
+2026-05-14 00:55:15,270 - INFO - ==================================================
+2026-05-14 00:55:15,270 - INFO -   N=3, run 1/3
+2026-05-14 00:55:15,270 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:55:46,115 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:55:46,115 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:55:46,116 - INFO -   N=3, run 2/3
+2026-05-14 00:55:46,116 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:56:12,672 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:56:12,673 - INFO -     ✓ Accuracy: 74.0%
+2026-05-14 00:56:12,673 - INFO -   N=3, run 3/3
+2026-05-14 00:56:12,673 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:56:45,463 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:56:45,464 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 00:56:45,464 - INFO -   Average accuracy for N=3: 70.0%
+2026-05-14 00:56:45,465 - INFO -   N=4, run 1/3
+2026-05-14 00:56:45,465 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:57:15,600 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:57:15,602 - INFO -     ✓ Accuracy: 60.0%
+2026-05-14 00:57:15,603 - INFO -   N=4, run 2/3
+2026-05-14 00:57:15,603 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:57:57,844 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:57:57,846 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 00:57:57,846 - INFO -   N=4, run 3/3
+2026-05-14 00:57:57,846 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:58:22,965 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:58:22,966 - INFO -     ✓ Accuracy: 52.0%
+2026-05-14 00:58:22,967 - INFO -   Average accuracy for N=4: 63.3%
+2026-05-14 00:58:22,967 - INFO -   N=5, run 1/3
+2026-05-14 00:58:22,967 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:58:47,098 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:58:47,100 - INFO -     ✓ Accuracy: 36.0%
+2026-05-14 00:58:47,100 - INFO -   N=5, run 2/3
+2026-05-14 00:58:47,100 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:59:25,517 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:59:25,518 - INFO -     ✓ Accuracy: 64.0%
+2026-05-14 00:59:25,518 - INFO -   N=5, run 3/3
+2026-05-14 00:59:25,519 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 00:59:51,440 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 00:59:51,442 - INFO -     ✓ Accuracy: 70.0%
+2026-05-14 00:59:51,442 - INFO -   Average accuracy for N=5: 56.7%
+2026-05-14 00:59:51,442 - INFO -   N=6, run 1/3
+2026-05-14 00:59:51,442 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:00:32,780 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:00:32,782 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 01:00:32,782 - INFO -   N=6, run 2/3
+2026-05-14 01:00:32,782 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:01:15,245 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:01:15,248 - WARNING - Could not extract valid accuracy from response
+2026-05-14 01:01:15,248 - WARNING -     ⚠️ Could not parse accuracy
+2026-05-14 01:01:15,248 - INFO -   N=6, run 3/3
+2026-05-14 01:01:15,248 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:01:48,743 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:01:48,745 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 01:01:48,745 - INFO -   Average accuracy for N=6: 63.0%
+2026-05-14 01:01:48,745 - INFO -   N=7, run 1/3
+2026-05-14 01:01:48,745 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:02:20,858 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:02:20,860 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 01:02:20,861 - INFO -   N=7, run 2/3
+2026-05-14 01:02:20,861 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:03:02,128 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:03:02,130 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 01:03:02,130 - INFO -   N=7, run 3/3
+2026-05-14 01:03:02,131 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:03:30,854 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:03:30,856 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:03:30,856 - INFO -   Average accuracy for N=7: 31.3%
+2026-05-14 01:03:30,856 - INFO -   N=8, run 1/3
+2026-05-14 01:03:30,856 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:04:06,248 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:04:06,249 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:04:06,249 - INFO -   N=8, run 2/3
+2026-05-14 01:04:06,249 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:04:33,877 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:04:33,879 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:04:33,879 - INFO -   N=8, run 3/3
+2026-05-14 01:04:33,879 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:05:18,179 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:05:18,180 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 01:05:18,180 - INFO -   Average accuracy for N=8: 36.0%
+2026-05-14 01:05:18,180 - INFO -
+==================================================
+2026-05-14 01:05:18,180 - INFO - Running P06
+2026-05-14 01:05:18,180 - INFO - ==================================================
+2026-05-14 01:05:18,180 - INFO -   N=3, run 1/3
+2026-05-14 01:05:18,180 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:05:48,490 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:05:48,492 - INFO -     ✓ Accuracy: 76.0%
+2026-05-14 01:05:48,492 - INFO -   N=3, run 2/3
+2026-05-14 01:05:48,493 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:06:25,037 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:06:25,040 - INFO -     ✓ Accuracy: 92.0%
+2026-05-14 01:06:25,040 - INFO -   N=3, run 3/3
+2026-05-14 01:06:25,040 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:07:07,542 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:07:07,544 - INFO -     ✓ Accuracy: 82.0%
+2026-05-14 01:07:07,544 - INFO -   Average accuracy for N=3: 83.3%
+2026-05-14 01:07:07,545 - INFO -   N=4, run 1/3
+2026-05-14 01:07:07,545 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:07:43,217 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:07:43,219 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 01:07:43,219 - INFO -   N=4, run 2/3
+2026-05-14 01:07:43,219 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:08:10,176 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:08:10,178 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 01:08:10,179 - INFO -   N=4, run 3/3
+2026-05-14 01:08:10,179 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:08:37,189 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:08:37,191 - INFO -     ✓ Accuracy: 84.0%
+2026-05-14 01:08:37,192 - INFO -   Average accuracy for N=4: 80.0%
+2026-05-14 01:08:37,192 - INFO -   N=5, run 1/3
+2026-05-14 01:08:37,192 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:09:08,195 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:09:08,197 - INFO -     ✓ Accuracy: 40.0%
+2026-05-14 01:09:08,197 - INFO -   N=5, run 2/3
+2026-05-14 01:09:08,197 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:09:35,999 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:09:36,000 - INFO -     ✓ Accuracy: 44.0%
+2026-05-14 01:09:36,000 - INFO -   N=5, run 3/3
+2026-05-14 01:09:36,001 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:10:08,541 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:10:08,543 - INFO -     ✓ Accuracy: 64.0%
+2026-05-14 01:10:08,543 - INFO -   Average accuracy for N=5: 49.3%
+2026-05-14 01:10:08,543 - INFO -   N=6, run 1/3
+2026-05-14 01:10:08,543 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:10:34,435 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:10:34,436 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 01:10:34,436 - INFO -   N=6, run 2/3
+2026-05-14 01:10:34,437 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:11:08,807 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:11:08,808 - INFO -     ✓ Accuracy: 52.0%
+2026-05-14 01:11:08,808 - INFO -   N=6, run 3/3
+2026-05-14 01:11:08,808 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:12:01,007 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:12:01,009 - INFO -     ✓ Accuracy: 64.0%
+2026-05-14 01:12:01,009 - INFO -   Average accuracy for N=6: 58.0%
+2026-05-14 01:12:01,009 - INFO -   N=7, run 1/3
+2026-05-14 01:12:01,009 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:13:23,011 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:13:23,013 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 01:13:23,013 - INFO -   N=7, run 2/3
+2026-05-14 01:13:23,013 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:14:02,986 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:14:02,988 - INFO -     ✓ Accuracy: 36.0%
+2026-05-14 01:14:02,988 - INFO -   N=7, run 3/3
+2026-05-14 01:14:02,988 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:14:27,041 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:14:27,043 - INFO -     ✓ Accuracy: 36.0%
+2026-05-14 01:14:27,043 - INFO -   Average accuracy for N=7: 32.0%
+2026-05-14 01:14:27,043 - INFO -   N=8, run 1/3
+2026-05-14 01:14:27,043 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:15:08,433 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:15:08,435 - INFO -     ✓ Accuracy: 22.0%
+2026-05-14 01:15:08,436 - INFO -   N=8, run 2/3
+2026-05-14 01:15:08,436 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:15:47,230 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:15:47,232 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:15:47,232 - INFO -   N=8, run 3/3
+2026-05-14 01:15:47,233 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:16:36,846 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:16:36,847 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 01:16:36,847 - INFO -   Average accuracy for N=8: 28.0%
+2026-05-14 01:16:36,848 - INFO -
+==================================================
+2026-05-14 01:16:36,848 - INFO - Running P07
+2026-05-14 01:16:36,848 - INFO - ==================================================
+2026-05-14 01:16:36,848 - INFO -   N=3, run 1/3
+2026-05-14 01:16:36,848 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:16:59,545 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:16:59,546 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 01:16:59,546 - INFO -   N=3, run 2/3
+2026-05-14 01:16:59,547 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:17:26,749 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:17:26,750 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 01:17:26,750 - INFO -   N=3, run 3/3
+2026-05-14 01:17:26,750 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:17:45,977 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:17:45,978 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 01:17:45,978 - INFO -   Average accuracy for N=3: 96.7%
+2026-05-14 01:17:45,979 - INFO -   N=4, run 1/3
+2026-05-14 01:17:45,979 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:18:09,897 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:18:09,898 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 01:18:09,898 - INFO -   N=4, run 2/3
+2026-05-14 01:18:09,898 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:18:29,619 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:18:29,621 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 01:18:29,621 - INFO -   N=4, run 3/3
+2026-05-14 01:18:29,621 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:18:56,606 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:18:56,608 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 01:18:56,608 - INFO -   Average accuracy for N=4: 96.7%
+2026-05-14 01:18:56,608 - INFO -   N=5, run 1/3
+2026-05-14 01:18:56,608 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:19:19,785 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:19:19,787 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 01:19:19,787 - INFO -   N=5, run 2/3
+2026-05-14 01:19:19,788 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:19:35,802 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:19:35,803 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 01:19:35,803 - INFO -   N=5, run 3/3
+2026-05-14 01:19:35,803 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:20:00,967 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:20:00,968 - INFO -     ✓ Accuracy: 100.0%
+2026-05-14 01:20:00,968 - INFO -   Average accuracy for N=5: 97.3%
+2026-05-14 01:20:00,969 - INFO -   N=6, run 1/3
+2026-05-14 01:20:00,969 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:20:22,917 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:20:22,918 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 01:20:22,919 - INFO -   N=6, run 2/3
+2026-05-14 01:20:22,919 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:20:52,259 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:20:52,261 - INFO -     ✓ Accuracy: 96.0%
+2026-05-14 01:20:52,262 - INFO -   N=6, run 3/3
+2026-05-14 01:20:52,262 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:21:20,664 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:21:20,666 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 01:21:20,666 - INFO -   Average accuracy for N=6: 95.3%
+2026-05-14 01:21:20,666 - INFO -   N=7, run 1/3
+2026-05-14 01:21:20,666 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:21:41,329 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:21:41,330 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 01:21:41,330 - INFO -   N=7, run 2/3
+2026-05-14 01:21:41,330 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:22:10,031 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:22:10,032 - INFO -     ✓ Accuracy: 98.0%
+2026-05-14 01:22:10,033 - INFO -   N=7, run 3/3
+2026-05-14 01:22:10,033 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:22:35,331 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:22:35,333 - INFO -     ✓ Accuracy: 92.0%
+2026-05-14 01:22:35,334 - INFO -   Average accuracy for N=7: 96.0%
+2026-05-14 01:22:35,334 - INFO -   N=8, run 1/3
+2026-05-14 01:22:35,334 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:23:03,053 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:23:03,055 - INFO -     ✓ Accuracy: 76.0%
+2026-05-14 01:23:03,055 - INFO -   N=8, run 2/3
+2026-05-14 01:23:03,055 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:23:24,205 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:23:24,207 - INFO -     ✓ Accuracy: 84.0%
+2026-05-14 01:23:24,207 - INFO -   N=8, run 3/3
+2026-05-14 01:23:24,207 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:24:05,034 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:24:05,036 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 01:24:05,036 - INFO -   Average accuracy for N=8: 84.7%
+2026-05-14 01:24:05,036 - INFO -
+==================================================
+2026-05-14 01:24:05,036 - INFO - Running P08
+2026-05-14 01:24:05,036 - INFO - ==================================================
+2026-05-14 01:24:05,036 - INFO -   N=3, run 1/3
+2026-05-14 01:24:05,036 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:24:33,550 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:24:33,553 - INFO -     ✓ Accuracy: 80.0%
+2026-05-14 01:24:33,553 - INFO -   N=3, run 2/3
+2026-05-14 01:24:33,556 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:25:05,880 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:25:05,882 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 01:25:05,882 - INFO -   N=3, run 3/3
+2026-05-14 01:25:05,882 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:25:35,699 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:25:35,701 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 01:25:35,701 - INFO -   Average accuracy for N=3: 72.0%
+2026-05-14 01:25:35,701 - INFO -   N=4, run 1/3
+2026-05-14 01:25:35,701 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:26:01,130 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:26:01,131 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 01:26:01,131 - INFO -   N=4, run 2/3
+2026-05-14 01:26:01,132 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:26:32,031 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:26:32,033 - INFO -     ✓ Accuracy: 66.0%
+2026-05-14 01:26:32,033 - INFO -   N=4, run 3/3
+2026-05-14 01:26:32,033 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:27:07,699 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:27:07,701 - INFO -     ✓ Accuracy: 62.0%
+2026-05-14 01:27:07,701 - INFO -   Average accuracy for N=4: 65.3%
+2026-05-14 01:27:07,701 - INFO -   N=5, run 1/3
+2026-05-14 01:27:07,701 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:27:26,995 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:27:26,999 - INFO -     ✓ Accuracy: 44.0%
+2026-05-14 01:27:26,999 - INFO -   N=5, run 2/3
+2026-05-14 01:27:26,999 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:27:51,627 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:27:51,629 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 01:27:51,630 - INFO -   N=5, run 3/3
+2026-05-14 01:27:51,630 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:28:18,477 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:28:18,479 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:28:18,480 - INFO -   Average accuracy for N=5: 53.3%
+2026-05-14 01:28:18,480 - INFO -   N=6, run 1/3
+2026-05-14 01:28:18,480 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:29:00,181 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:29:00,183 - INFO -     ✓ Accuracy: 44.0%
+2026-05-14 01:29:00,184 - INFO -   N=6, run 2/3
+2026-05-14 01:29:00,184 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:29:30,429 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:29:30,431 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 01:29:30,431 - INFO -   N=6, run 3/3
+2026-05-14 01:29:30,431 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:29:49,559 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:29:49,564 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 01:29:49,564 - INFO -   Average accuracy for N=6: 53.3%
+2026-05-14 01:29:49,564 - INFO -   N=7, run 1/3
+2026-05-14 01:29:49,564 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:30:10,823 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:30:10,825 - INFO -     ✓ Accuracy: 58.0%
+2026-05-14 01:30:10,825 - INFO -   N=7, run 2/3
+2026-05-14 01:30:10,825 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:30:29,381 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:30:29,383 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 01:30:29,383 - INFO -   N=7, run 3/3
+2026-05-14 01:30:29,383 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:30:58,923 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:30:58,925 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 01:30:58,925 - INFO -   Average accuracy for N=7: 39.3%
+2026-05-14 01:30:58,925 - INFO -   N=8, run 1/3
+2026-05-14 01:30:58,925 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:31:17,532 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:31:17,533 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 01:31:17,533 - INFO -   N=8, run 2/3
+2026-05-14 01:31:17,533 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:31:35,234 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:31:35,238 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 01:31:35,238 - INFO -   N=8, run 3/3
+2026-05-14 01:31:35,238 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:32:00,735 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:32:00,737 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 01:32:00,737 - INFO -   Average accuracy for N=8: 25.3%
+2026-05-14 01:32:00,737 - INFO -
+==================================================
+2026-05-14 01:32:00,737 - INFO - Running P09
+2026-05-14 01:32:00,737 - INFO - ==================================================
+2026-05-14 01:32:00,737 - INFO -   N=3, run 1/3
+2026-05-14 01:32:00,737 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:32:20,630 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:32:20,632 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 01:32:20,632 - INFO -   N=3, run 2/3
+2026-05-14 01:32:20,632 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:32:45,483 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:32:45,485 - INFO -     ✓ Accuracy: 68.0%
+2026-05-14 01:32:45,485 - INFO -   N=3, run 3/3
+2026-05-14 01:32:45,485 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:33:17,703 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:33:17,705 - INFO -     ✓ Accuracy: 76.0%
+2026-05-14 01:33:17,706 - INFO -   Average accuracy for N=3: 70.7%
+2026-05-14 01:33:17,706 - INFO -   N=4, run 1/3
+2026-05-14 01:33:17,706 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:33:49,457 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:33:49,460 - INFO -     ✓ Accuracy: 56.0%
+2026-05-14 01:33:49,460 - INFO -   N=4, run 2/3
+2026-05-14 01:33:49,460 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:34:21,727 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:34:21,730 - INFO -     ✓ Accuracy: 48.0%
+2026-05-14 01:34:21,730 - INFO -   N=4, run 3/3
+2026-05-14 01:34:21,730 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:35:09,679 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:35:09,681 - INFO -     ✓ Accuracy: 44.0%
+2026-05-14 01:35:09,681 - INFO -   Average accuracy for N=4: 49.3%
+2026-05-14 01:35:09,681 - INFO -   N=5, run 1/3
+2026-05-14 01:35:09,682 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:35:37,311 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:35:37,314 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:35:37,314 - INFO -   N=5, run 2/3
+2026-05-14 01:35:37,314 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:36:11,257 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:36:11,260 - INFO -     ✓ Accuracy: 64.0%
+2026-05-14 01:36:11,260 - INFO -   N=5, run 3/3
+2026-05-14 01:36:11,260 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:36:35,685 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:36:35,687 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 01:36:35,687 - INFO -   Average accuracy for N=5: 42.0%
+2026-05-14 01:36:35,687 - INFO -   N=6, run 1/3
+2026-05-14 01:36:35,687 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:36:57,291 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:36:57,295 - INFO -     ✓ Accuracy: 56.0%
+2026-05-14 01:36:57,295 - INFO -   N=6, run 2/3
+2026-05-14 01:36:57,295 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:37:44,609 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:37:44,611 - INFO -     ✓ Accuracy: 22.0%
+2026-05-14 01:37:44,611 - INFO -   N=6, run 3/3
+2026-05-14 01:37:44,611 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:38:18,790 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:38:18,791 - INFO -     ✓ Accuracy: 38.0%
+2026-05-14 01:38:18,792 - INFO -   Average accuracy for N=6: 38.7%
+2026-05-14 01:38:18,792 - INFO -   N=7, run 1/3
+2026-05-14 01:38:18,792 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:38:48,607 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:38:48,609 - INFO -     ✓ Accuracy: 22.0%
+2026-05-14 01:38:48,609 - INFO -   N=7, run 2/3
+2026-05-14 01:38:48,610 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:39:17,748 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:39:17,750 - INFO -     ✓ Accuracy: 28.0%
+2026-05-14 01:39:17,751 - INFO -   N=7, run 3/3
+2026-05-14 01:39:17,751 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:39:48,752 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:39:48,753 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 01:39:48,753 - INFO -   Average accuracy for N=7: 27.3%
+2026-05-14 01:39:48,753 - INFO -   N=8, run 1/3
+2026-05-14 01:39:48,753 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:40:28,839 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:40:28,841 - INFO -     ✓ Accuracy: 24.0%
+2026-05-14 01:40:28,841 - INFO -   N=8, run 2/3
+2026-05-14 01:40:28,841 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:41:08,722 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:41:08,725 - INFO -     ✓ Accuracy: 12.0%
+2026-05-14 01:41:08,725 - INFO -   N=8, run 3/3
+2026-05-14 01:41:08,726 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:41:46,427 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:41:46,429 - INFO -     ✓ Accuracy: 32.0%
+2026-05-14 01:41:46,429 - INFO -   Average accuracy for N=8: 22.7%
+2026-05-14 01:41:46,429 - INFO -
+==================================================
+2026-05-14 01:41:46,429 - INFO - Running P10
+2026-05-14 01:41:46,429 - INFO - ==================================================
+2026-05-14 01:41:46,429 - INFO -   N=3, run 1/3
+2026-05-14 01:41:46,429 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:42:01,534 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:42:01,536 - INFO -     ✓ Accuracy: 92.0%
+2026-05-14 01:42:01,536 - INFO -   N=3, run 2/3
+2026-05-14 01:42:01,536 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:42:19,538 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:42:19,539 - INFO -     ✓ Accuracy: 86.0%
+2026-05-14 01:42:19,540 - INFO -   N=3, run 3/3
+2026-05-14 01:42:19,540 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:42:56,215 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:42:56,217 - INFO -     ✓ Accuracy: 86.0%
+2026-05-14 01:42:56,217 - INFO -   Average accuracy for N=3: 88.0%
+2026-05-14 01:42:56,218 - INFO -   N=4, run 1/3
+2026-05-14 01:42:56,218 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:43:31,079 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:43:31,081 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 01:43:31,082 - INFO -   N=4, run 2/3
+2026-05-14 01:43:31,082 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:44:02,921 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:44:02,923 - INFO -     ✓ Accuracy: 90.0%
+2026-05-14 01:44:02,923 - INFO -   N=4, run 3/3
+2026-05-14 01:44:02,923 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:44:20,560 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:44:20,575 - INFO -     ✓ Accuracy: 84.0%
+2026-05-14 01:44:20,576 - INFO -   Average accuracy for N=4: 87.3%
+2026-05-14 01:44:20,576 - INFO -   N=5, run 1/3
+2026-05-14 01:44:20,576 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:44:51,179 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:44:51,182 - INFO -     ✓ Accuracy: 90.0%
+2026-05-14 01:44:51,182 - INFO -   N=5, run 2/3
+2026-05-14 01:44:51,182 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:45:25,714 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:45:25,716 - INFO -     ✓ Accuracy: 94.0%
+2026-05-14 01:45:25,716 - INFO -   N=5, run 3/3
+2026-05-14 01:45:25,716 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:45:53,751 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:45:53,752 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 01:45:53,752 - INFO -   Average accuracy for N=5: 90.7%
+2026-05-14 01:45:53,752 - INFO -   N=6, run 1/3
+2026-05-14 01:45:53,752 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:46:17,234 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:46:17,235 - INFO -     ✓ Accuracy: 90.0%
+2026-05-14 01:46:17,236 - INFO -   N=6, run 2/3
+2026-05-14 01:46:17,236 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:46:41,565 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:46:41,567 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 01:46:41,567 - INFO -   N=6, run 3/3
+2026-05-14 01:46:41,567 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:47:20,245 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:47:20,247 - INFO -     ✓ Accuracy: 72.0%
+2026-05-14 01:47:20,247 - INFO -   Average accuracy for N=6: 83.3%
+2026-05-14 01:47:20,247 - INFO -   N=7, run 1/3
+2026-05-14 01:47:20,247 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:47:43,646 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:47:43,648 - INFO -     ✓ Accuracy: 78.0%
+2026-05-14 01:47:43,648 - INFO -   N=7, run 2/3
+2026-05-14 01:47:43,648 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:48:33,399 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:48:33,405 - WARNING - Could not extract valid accuracy from response
+2026-05-14 01:48:33,405 - WARNING -     ⚠️ Could not parse accuracy
+2026-05-14 01:48:33,405 - INFO -   N=7, run 3/3
+2026-05-14 01:48:33,405 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:48:56,111 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:48:56,112 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 01:48:56,112 - INFO -   Average accuracy for N=7: 83.0%
+2026-05-14 01:48:56,112 - INFO -   N=8, run 1/3
+2026-05-14 01:48:56,112 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:49:34,076 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:49:34,077 - INFO -     ✓ Accuracy: 88.0%
+2026-05-14 01:49:34,077 - INFO -   N=8, run 2/3
+2026-05-14 01:49:34,078 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:50:12,491 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:50:12,493 - INFO -     ✓ Accuracy: 76.0%
+2026-05-14 01:50:12,493 - INFO -   N=8, run 3/3
+2026-05-14 01:50:12,493 - INFO - AFC is enabled with max remote calls: 10.
+2026-05-14 01:50:49,352 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent "HTTP/1.1 200 OK"
+2026-05-14 01:50:49,353 - INFO -     ✓ Accuracy: 62.0%
+2026-05-14 01:50:49,353 - INFO -   Average accuracy for N=8: 75.3%
+2026-05-14 01:50:49,353 - INFO -
+==================================================
+2026-05-14 01:50:49,353 - INFO - Saving results...
+2026-05-14 01:50:49,453 - INFO - Results saved to results.csv
+2026-05-14 01:50:49,454 - INFO - Plotting results...
+2026-05-14 01:50:50,552 - INFO - Graph saved to graph.png
+
+Process finished with exit code 0
